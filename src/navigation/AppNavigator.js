@@ -1,4 +1,5 @@
 import React from 'react';
+import { Text } from 'react-native';
 import { NavigationContainer } from '@react-navigation/native';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 
@@ -60,7 +61,7 @@ export default function AppNavigator() {
 }
 
 const TabIcon = ({ icon, color }) => (
-  <span style={{ fontSize: 24, filter: color === '#007AFF' ? 'none' : 'grayscale(100%)' }}>
+  <Text style={{ fontSize: 24, color }}>
     {icon}
-  </span>
+  </Text>
 );
