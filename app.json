@@ -32,6 +32,12 @@
         "projectId": "4aa81e6b-0e0f-4cc7-a45a-8fc1fcc5474b"
       }
     },
-    "owner": "devthuan"
+    "owner": "devthuan",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/4aa81e6b-0e0f-4cc7-a45a-8fc1fcc5474b"
+    }
   }
 }
